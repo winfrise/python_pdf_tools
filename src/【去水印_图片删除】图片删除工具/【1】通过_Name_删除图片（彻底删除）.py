@@ -1,5 +1,7 @@
 import pymupdf
-
+import os,sys
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils import batch_process_file_with_callback
 
 def delete_images_by_name(
     input_path: str,
@@ -32,7 +34,7 @@ def delete_images_by_name(
                 try:
                     doc._deleteObject(xref)          # 替换为底层删除方法
                     deleted_xrefs.append(xref)
-                    print(f"[删除] 页面 {page.number + 1}: xref={xref}, name='{img_name}'")
+                    # print(f"[删除] 页面 {page.number + 1}: xref={xref}, name='{img_name}'")
                 except Exception as e:
                     print(f"[跳过] 页面 {page.number + 1}: xref={xref}, name='{img_name}'，原因: {e}")
 
@@ -40,16 +42,31 @@ def delete_images_by_name(
     doc.ez_save(output_path)
     doc.close()
 
+    print(input_path)
+    print(f"\n完成。共删除 {len(deleted_xrefs)} 张图片：{deleted_xrefs}")
     return {"deleted_xrefs": deleted_xrefs}
 
 
 # ========== 使用示例 ==========
 if __name__ == "__main__":
-    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/用所选项目新建的文件夹/大志老师专属-浦东中考志愿填报工具箱.pdf"
-    output_pdf = input_pdf.replace('.pdf', '_删除图片.pdf')
+    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/9/001/002"
 
     # 要删除的图片内部名称（可多个）
-    target_names = ["KSPX1"]
+    target_names = ["Im0"]
 
-    result = delete_images_by_name(input_pdf, output_pdf, target_names)
-    print(f"\n完成。共删除 {len(result['deleted_xrefs'])} 张图片：{result['deleted_xrefs']}")
+    if os.path.isfile(input_pdf):
+        output_pdf = input_pdf.replace('.pdf', '_删除图片.pdf')
+        delete_images_by_name(input_pdf, output_pdf, target_names)
+    elif os.path.isdir(input_pdf):
+        def callback_func(input_file, output_file):
+            delete_images_by_name(input_file, output_file, target_names)
+
+        input_dir = input_pdf
+        output_dir = f"{input_dir}_删除图片"
+        batch_process_file_with_callback(
+            input_dir=input_dir, 
+            output_dir=output_dir,
+            callback_func=callback_func    
+        )
+    else:
+        print(f"【错误】：输入路径既不是文件也不是目录 -> {input_pdf}")

@@ -117,7 +117,7 @@ def dump_xobjects(pdf_path, page_range, detail_mode = False):
 
 
 if __name__ == "__main__":
-    pdf_path = "/Volumes/西数4T外置/Chrome下载目录/英国文学2026笔记自己整理.pdf"
+    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/9/001/002_删除图片/(1.1)--初三语文培训班学习用书-秋上-全国版A加-讲义1-.pdf"
     page_range = '2-5'
     detail_mode = False
 
