@@ -69,7 +69,7 @@ def blank_fm2(input_pdf: str, output_pdf: str, target_name="Fm3", try_run=True):
 
 
 if __name__ == "__main__":
-    input_path = "/Volumes/西数4T外置/百度网盘默认下载/9/001/002_删除图片"
+    input_path = "/Volumes/西数4T外置/百度网盘默认下载/9/001"
     target_name = ["Fm1", "Fm2"]  # Fm1, Fm2, Fm0
     try_run = False
 
