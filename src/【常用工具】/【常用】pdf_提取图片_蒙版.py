@@ -59,20 +59,21 @@ def extract_pdf_images(pdf_path, output_dir, page_range):
                         # 捕获 bad xref 错误，忽略蒙版，按原图处理
                         print(f"  [警告] 第 {page_num+1} 页图 {img_index+1} 蒙版引用无效 (bad xref)，将作为普通图片处理。")
                         has_mask = False
-
+                        
+                inner_name = img[7] # 文档流中的名字
                 # 4. 根据是否有有效蒙版执行保存逻辑
                 if has_mask and pil_mask:
                     # --- 有蒙版逻辑 ---
                     pil_img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
                     pil_img.putalpha(pil_mask)
                     
-                    output_path = os.path.join(output_dir, f"page{page_num+1}_img{img_index+1}_masked.png")
+                    output_path = os.path.join(output_dir, f"page{page_num+1}_img{img_index+1}_masked_{inner_name}.png")
                     pil_img.save(output_path, "PNG")
                     print(f"[蒙版合成] {output_path}")
                     
                 else:
                     # --- 无蒙版逻辑 (直接保存) ---
-                    output_path = os.path.join(output_dir, f"page{page_num+1}_img{img_index+1}.{image_ext}")
+                    output_path = os.path.join(output_dir, f"page{page_num+1}_img{img_index+1}{inner_name}.{image_ext}")
                     with open(output_path, "wb") as f:
                         f.write(image_bytes)
                     print(f"[直接保存] {output_path}")
@@ -87,7 +88,7 @@ def extract_pdf_images(pdf_path, output_dir, page_range):
 
 if __name__ == "__main__":
 
-    INPUT_FILE = "/Volumes/西数4T外置/百度网盘默认下载/未命名文件夹/6西南地区.pdf" 
+    INPUT_FILE = "/Users/teacher/Desktop/未命名文件夹 2/展柜清单.xlsx你好(1).pdf" 
     PAGE_RANGE = "1-10"
 
     if os.path.isfile(INPUT_FILE):
