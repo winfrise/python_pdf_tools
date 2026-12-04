@@ -50,15 +50,15 @@ def delete_images_by_name(
 
 # ========== 使用示例 ==========
 if __name__ == "__main__":
-    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/9/001__去水印_去水印_Fm1_Fm2"
+    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/三庄全真模拟冲刺卷医学--x(1).pdf"
 
     # 要删除的图片内部名称（可多个）
     target_names = ["Im0"]
 
     def is_image_size_match(doc, xref):
         try:
-            TARGET_WIDTH = 2481
-            TARGET_HEIGHT = 3509
+            TARGET_WIDTH = 2251
+            TARGET_HEIGHT = 431
             TOLERANCE = 5
 
             img_info = doc.extract_image(xref)

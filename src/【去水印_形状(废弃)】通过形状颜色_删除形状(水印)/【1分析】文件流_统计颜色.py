@@ -150,6 +150,6 @@ def analyze_pdf_colors(pdf_path, pages):
 
 
 if __name__ == "__main__":
-    pdf_file = "/Users/teacher/Desktop/百度网盘下载/口腔医学中心/002/1.pdf"
+    pdf_file = "/Volumes/西数4T外置/百度网盘默认下载/11111即评.pdf"
     pages = "1-5"
     analyze_pdf_colors(pdf_path=pdf_file, pages=pages)

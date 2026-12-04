@@ -75,4 +75,4 @@ def diagnose_pdf_colors(pdf_path, max_pages=15):
 
 if __name__ == "__main__":
     # 请确保将路径替换为你自己的文件路径
-    diagnose_pdf_colors("/Volumes/西数4T外置/百度网盘默认下载/1.「在这里→」TestDaily原创-AP微积分BC手册9.0版.pdf")
+    diagnose_pdf_colors("/Volumes/西数4T外置/Chrome下载目录/高照丨2027资料分析知识点总结笔记.pdf")

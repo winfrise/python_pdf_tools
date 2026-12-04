@@ -88,7 +88,7 @@ def extract_pdf_images(pdf_path, output_dir, page_range):
 
 if __name__ == "__main__":
 
-    INPUT_FILE = "/Users/teacher/Desktop/未命名文件夹 2/展柜清单.xlsx你好(1).pdf" 
+    INPUT_FILE = "/Volumes/西数4T外置/百度网盘默认下载/物理寒假营打印卷+(2) (1).pdf" 
     PAGE_RANGE = "1-10"
 
     if os.path.isfile(INPUT_FILE):

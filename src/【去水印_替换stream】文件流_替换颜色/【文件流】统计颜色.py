@@ -84,6 +84,6 @@ def analyze_pdf_colors(pdf_path, pages):
     doc.close()
 
 if __name__ == "__main__":
-    pdf_file = "/Volumes/西数4T外置/百度网盘默认下载/2026高一化学（必修一）一课一练 (1).pdf" 
+    pdf_file = "/Volumes/西数4T外置/Chrome下载目录/未命名文件夹/询比采购文件-宝地静安消防报警系统维保维修印.pdf" 
     pages = "1-5"
     stats = analyze_pdf_colors(pdf_path=pdf_file, pages=pages)

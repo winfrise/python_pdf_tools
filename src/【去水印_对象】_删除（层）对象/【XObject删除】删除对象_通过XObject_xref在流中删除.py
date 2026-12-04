@@ -69,8 +69,8 @@ def blank_fm2(input_pdf: str, output_pdf: str, target_name="Fm3", try_run=True):
 
 
 if __name__ == "__main__":
-    input_path = "/Volumes/西数4T外置/百度网盘默认下载/9/001"
-    target_name = ["Fm1", "Fm2"]  # Fm1, Fm2, Fm0
+    input_path = "/Volumes/西数4T外置/Chrome下载目录/I+Wish+-+악보바다.pdf"
+    target_name = ["Fm0"]  # Fm1, Fm2, Fm0
     try_run = False
 
     output_suffix = "标记" if try_run else "去水印"

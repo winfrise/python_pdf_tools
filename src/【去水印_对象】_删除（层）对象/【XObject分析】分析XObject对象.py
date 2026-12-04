@@ -117,7 +117,7 @@ def dump_xobjects(pdf_path, page_range, detail_mode = False):
 
 
 if __name__ == "__main__":
-    pdf_path = "/Users/teacher/Desktop/未命名文件夹 2/展柜清单.xlsx你好(1).pdf"
+    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/基础讲义一/判断推理【讲义-带笔记】.pdf"
     page_range = '1-5'
     detail_mode = False
 
