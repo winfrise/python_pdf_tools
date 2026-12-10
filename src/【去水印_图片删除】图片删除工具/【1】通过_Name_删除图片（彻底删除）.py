@@ -33,8 +33,8 @@ def delete_images_by_name(
             if img_name in names_to_delete and xref not in deleted_xrefs:
                 try:
                     doc._deleteObject(xref)          # 替换为底层删除方法
-                    deleted_xrefs.append(xref)
-                    # print(f"[删除] 页面 {page.number + 1}: xref={xref}, name='{img_name}'")
+                    deleted_xrefs.append(f"{page.number}_{xref}")
+                    print(f"[删除] 页面 {page.number + 1}: xref={xref}, name='{img_name}'")
                 except Exception as e:
                     print(f"[跳过] 页面 {page.number + 1}: xref={xref}, name='{img_name}'，原因: {e}")
 
@@ -49,7 +49,7 @@ def delete_images_by_name(
 
 # ========== 使用示例 ==========
 if __name__ == "__main__":
-    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/三庄全真模拟冲刺卷医学--x(1).pdf"
+    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/用所选项目新建的文件夹 2/初二语文培训班学习用书-秋下-全国版A加-讲义2-正文.pdf"
 
     # 要删除的图片内部名称（可多个）
     target_names = ["Im0"]

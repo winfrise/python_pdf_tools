@@ -150,6 +150,6 @@ def analyze_pdf_colors(pdf_path, pages):
 
 
 if __name__ == "__main__":
-    pdf_file = "/Volumes/西数4T外置/百度网盘默认下载/11111即评.pdf"
+    pdf_file = "/Volumes/西数4T外置/Chrome下载目录/用所选项目新建的文件夹 2/【实验大题】2021-2025五年真题90道解析版.pdf"
     pages = "1-5"
     analyze_pdf_colors(pdf_path=pdf_file, pages=pages)

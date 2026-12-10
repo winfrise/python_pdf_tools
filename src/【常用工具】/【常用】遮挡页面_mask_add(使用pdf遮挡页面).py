@@ -69,7 +69,7 @@ def is_even(number):
 
 
 if __name__ == "__main__":
-    input_path = "/Users/teacher/Desktop/批量水印/001"
+    input_path = "/Volumes/西数4T外置/百度网盘默认下载/竣工图/线路结构图（全册）-谢鹏亮-PDF"
 
     # page_range 示例：1,3, 5-9
     page_range = "1-1000"
