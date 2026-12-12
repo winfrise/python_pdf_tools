@@ -117,7 +117,7 @@ def dump_xobjects(pdf_path, page_range, detail_mode = False):
 
 
 if __name__ == "__main__":
-    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/用所选项目新建的文件夹 2/初二语文培训班学习用书-秋下-全国版A加-讲义1-正文.pdf"
+    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/未命名文件夹/华电简答题集合.pdf"
     page_range = '1-5'
     detail_mode = False
 

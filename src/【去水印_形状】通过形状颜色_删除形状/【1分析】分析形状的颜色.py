@@ -75,4 +75,4 @@ def diagnose_pdf_colors(pdf_path, max_pages=15):
 
 if __name__ == "__main__":
     # 请确保将路径替换为你自己的文件路径
-    diagnose_pdf_colors("/Volumes/西数4T外置/Chrome下载目录/用所选项目新建的文件夹 2/【实验大题】2021-2025五年真题90道解析版.pdf")
+    diagnose_pdf_colors("/Volumes/西数4T外置/百度网盘默认下载/未命名文件夹/华电简答题集合.pdf")
