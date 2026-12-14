@@ -37,7 +37,7 @@ def pdf_to_images(input_file,  page_range, dpi=72, img_format="jpg"):
 # --- 使用示例 ---
 if __name__ == "__main__":
 
-    INPUT_PDF = "/Volumes/西数4T外置/百度网盘默认下载/理科去水印/001" 
+    INPUT_PDF = "/Volumes/西数4T外置/百度网盘默认下载/高考历史《二轮扫盲点 三轮破难点》课程电子资料/1.历史阶段特征（已更完）/2.历史阶段  中国近现代史.pdf" 
     DPI = 300
     PAGE_RANGE = '1-1000'
     IMG_FORMAT = 'jpg'
