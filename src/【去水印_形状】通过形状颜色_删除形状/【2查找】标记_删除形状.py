@@ -109,7 +109,7 @@ if __name__ == "__main__":
                     return True
         return False
 
-    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/1-14/1.pdf"
+    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/试卷/2026下半年省考第六季行测模考大赛（贵州卷）.pdf"
     output_pdf = input_pdf.replace('.pdf', '_output_标记目标形状.pdf')
     is_target_shape_func = check_target_shape_by_fill
 
@@ -118,5 +118,5 @@ if __name__ == "__main__":
         input_pdf=input_pdf,
         output_pdf=output_pdf,
         is_target_shape_func=is_target_shape_func,
-        dry_run=False,   # ← 改成 False 即彻底删除
+        dry_run=True,   # ← 改成 False 即彻底删除
     )
