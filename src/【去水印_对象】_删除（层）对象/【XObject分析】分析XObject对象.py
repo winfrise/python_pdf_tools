@@ -117,7 +117,7 @@ def dump_xobjects(pdf_path, page_range, detail_mode = False):
 
 
 if __name__ == "__main__":
-    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/试卷/2026下半年省考第六季行测模考大赛（贵州卷）.pdf"
+    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/解密/BST-BMI325-DS000-Tinno-05.PDF"
     page_range = '1-5'
     detail_mode = False
 
