@@ -1,4 +1,8 @@
 import fitz  # PyMuPDF
+import os, sys
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from utils import  batch_process_file_with_callback
 
 def replace_color_in_stream(pdf_path, output_path, old_color_str, new_color_str):
     """
@@ -59,16 +63,35 @@ def replace_color_in_stream(pdf_path, output_path, old_color_str, new_color_str)
     doc.close()
 # --- 使用示例 ---
 if __name__ == "__main__":
-    input_path = "/Volumes/西数4T外置/百度网盘默认下载/111_20261219_145106/001__去水印_去水印_ALL_output_遮挡_output_遮挡/1023050_13_化妆舞会_AI五线谱 2026-12-19 14212 17.pdf"
+    input_path = "/Volumes/西数4T外置/百度网盘默认下载/111_20261219_145106/001__去水印_去水印_ALL_output_遮挡_output_遮挡"
     output_path = input_path.replace('.pdf', '_替换颜色.pdf')
 
     old_color_str = ".5608 .5608 .5608 rg"
-    # new_color_str = "1 1 1 rg"
+    new_color_str = "1 1 1 rg"
     # new_color_str = "0 1 0 rg" # 绿色
-    new_color_str = "1 0 0 rg" # 红色
-    replace_color_in_stream(
-        pdf_path=input_path, 
-        output_path=output_path, 
-        old_color_str=old_color_str,  # 0.502 g 
-        new_color_str=new_color_str
-    )
+    # new_color_str = "1 0 0 rg" # 红色
+
+    if os.path.isfile(input_path):
+        replace_color_in_stream(
+            pdf_path=input_path, 
+            output_path=output_path, 
+            old_color_str=old_color_str,  # 0.502 g 
+            new_color_str=new_color_str
+        )
+    elif os.path.isdir(input_path):
+        def callback_func(input_file, output_file):
+            replace_color_in_stream(
+                pdf_path=input_file, 
+                output_path=output_file, 
+                old_color_str=old_color_str,  # 0.502 g 
+                new_color_str=new_color_str
+            )
+        input_dir = input_path
+        output_dir = f"{input_dir}_替换颜色"
+        batch_process_file_with_callback(
+            input_dir=input_dir,
+            output_dir=output_dir,
+            callback_func=callback_func
+        )
+    else:
+        print(f"【错误】：输入路径既不是文件也不是目录 -> {input_path}")
