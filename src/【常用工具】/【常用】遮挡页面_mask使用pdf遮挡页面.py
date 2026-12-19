@@ -69,7 +69,7 @@ def is_even(number):
 
 
 if __name__ == "__main__":
-    input_path = "/Volumes/西数4T外置/Chrome下载目录/用所选项目新建的文件夹 3/002"
+    input_path = "/Volumes/西数4T外置/百度网盘默认下载/111_20261219_145106/001__去水印_去水印_ALL_output_遮挡"
 
     # page_range 示例：1,3, 5-9
     page_range = "1-1000"
@@ -77,7 +77,7 @@ if __name__ == "__main__":
     # exclude_pages = {13, 26, 37, 48}
 
     def get_mask_path (page_num):
-        return "/Users/teacher/Desktop/mask.pdf"
+        return "/Volumes/西数4T外置/百度网盘默认下载/111_20261219_145106/mask2.pdf"
     
     mask_pdf_path = get_mask_path
 

@@ -59,10 +59,10 @@ def replace_color_in_stream(pdf_path, output_path, old_color_str, new_color_str)
     doc.close()
 # --- 使用示例 ---
 if __name__ == "__main__":
-    input_path = "/Volumes/西数4T外置/百度网盘默认下载/试卷/2026下半年省考第六季行测模考大赛（贵州卷）.pdf"
+    input_path = "/Volumes/西数4T外置/百度网盘默认下载/111_20261219_145106/001__去水印_去水印_ALL_output_遮挡_output_遮挡/1023050_13_化妆舞会_AI五线谱 2026-12-19 14212 17.pdf"
     output_path = input_path.replace('.pdf', '_替换颜色.pdf')
 
-    old_color_str = "0 0 0 rg"
+    old_color_str = ".5608 .5608 .5608 rg"
     # new_color_str = "1 1 1 rg"
     # new_color_str = "0 1 0 rg" # 绿色
     new_color_str = "1 0 0 rg" # 红色

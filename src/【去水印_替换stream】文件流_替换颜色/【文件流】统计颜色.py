@@ -84,6 +84,6 @@ def analyze_pdf_colors(pdf_path, pages):
     doc.close()
 
 if __name__ == "__main__":
-    pdf_file = "/Volumes/西数4T外置/百度网盘默认下载/试卷/2026下半年省考第六季行测模考大赛（贵州卷）.pdf" 
+    pdf_file = "/Volumes/西数4T外置/百度网盘默认下载/111_20261219_145106/001__去水印_去水印_ALL_output_遮挡_output_遮挡/1207984_13_拥抱微风（春风荡漾）三级难度_AI五线谱 2026-12-19 14212 8.pdf" 
     pages = "1-5"
     stats = analyze_pdf_colors(pdf_path=pdf_file, pages=pages)
