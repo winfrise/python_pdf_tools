@@ -128,7 +128,7 @@ if __name__ == "__main__":
     # # 名字 + 索引混用
     # blank_fm2(input_pdf, output_pdf, target_name=["Fm1", 0, -1], try_run=False)
 
-    input_path = "/Volumes/西数4T外置/百度网盘默认下载/解密/BST-BMI325-DS000-Tinno-05.pdf"
+    input_path = "/Volumes/西数4T外置/百度网盘默认下载/111_20261219_145106/001"
     target_name = ["ALL"]  # 支持 str / int / list；"ALL" 表示全部
     try_run = False
 

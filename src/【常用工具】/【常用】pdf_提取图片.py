@@ -47,7 +47,7 @@ def extract_images(input_file, page_range):
 # ================= 使用示例 =================
 if __name__ == "__main__":
 
-    INPUT_FILE = "/Volumes/西数4T外置/百度网盘默认下载/解密/27二建市政案例默写本.pdf"
+    INPUT_FILE = "/Volumes/西数4T外置/Chrome下载目录/用所选项目新建的文件夹 3/001"
     PAGE_RANGE = "1-1000"
 
     if os.path.isfile(INPUT_FILE):

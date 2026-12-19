@@ -117,7 +117,7 @@ def dump_xobjects(pdf_path, page_range, detail_mode = False):
 
 
 if __name__ == "__main__":
-    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/解密/BST-BMI325-DS000-Tinno-05.PDF"
+    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/111_20261219_145106/001/1122792_13_斗牛士_AI五线谱 2026-12-19 14212 2.pdf"
     page_range = '1-5'
     detail_mode = False
 
