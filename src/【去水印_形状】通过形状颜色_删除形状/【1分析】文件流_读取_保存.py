@@ -67,5 +67,5 @@ def save_raw_content_streams(input_pdf):
 # --- 使用示例 ---
 if __name__ == "__main__":
     # 将这里的路径替换为你实际的 PDF 文件路径
-    pdf_path = "/Volumes/西数4T外置/百度网盘默认下载/试卷/2026下半年省考第六季行测模考大赛（贵州卷）.pdf" 
+    pdf_path = "/Volumes/西数4T外置/Chrome下载目录/天哥事业编600题.pdf" 
     save_raw_content_streams(pdf_path)

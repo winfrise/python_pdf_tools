@@ -49,10 +49,10 @@ def delete_images_by_name(
 
 # ========== 使用示例 ==========
 if __name__ == "__main__":
-    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/用所选项目新建的文件夹 2/初二语文培训班学习用书-秋下-全国版A加-讲义2-正文.pdf"
+    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/解密/【珞研教育】电机学速成讲义.pdf"
 
     # 要删除的图片内部名称（可多个）
-    target_names = ["Im0"]
+    target_names = ["KSPX1"]
 
     if os.path.isfile(input_pdf):
         output_pdf = input_pdf.replace('.pdf', '_删除图片.pdf')

@@ -92,13 +92,13 @@ if __name__ == "__main__":
         fill_color = shape.get("fill")
         fill_opacity = shape.get("fill_opacity", 1.0)
         check_mode = "opacity"
-        if check_mode == 'opacity':
+        if check_mode == 'fill_color':
             target_fill_opacity = 0.0
             if fill_opacity and (round(fill_opacity, 2) == round(target_fill_opacity, 2)):
                 return True
         elif check_mode == 'fill_color':
             if fill_color:
-                target_color = (0.968, 0.968, 0.968)
+                target_color = (0.949, 0.949, 0.961)
                 rounded_fill_color = tuple(round(c, 2) for c in fill_color)
                 rounded_target_color = tuple(round(c, 2) for c in target_color)
                 if rounded_fill_color == rounded_target_color:
@@ -109,7 +109,7 @@ if __name__ == "__main__":
                     return True
         return False
 
-    input_pdf = "/Volumes/西数4T外置/百度网盘默认下载/试卷/2026下半年省考第六季行测模考大赛（贵州卷）.pdf"
+    input_pdf = "/Volumes/西数4T外置/Chrome下载目录/天哥事业编600题.pdf"
     output_pdf = input_pdf.replace('.pdf', '_output_标记目标形状.pdf')
     is_target_shape_func = check_target_shape_by_fill
 

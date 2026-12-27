@@ -58,7 +58,7 @@ def remove_pdf_password(input_file, password):
 # --- 使用示例 ---
 if __name__ == "__main__":
     # 替换为你实际的文件路径和密码
-    file_path = "/Users/teacher/Desktop/排版/（已压缩）海连内部图册2025.9.2（原）.pdf"
-    pwd = ""
+    file_path = "/Volumes/西数4T外置/Chrome下载目录/01 2025TonicEnglish“多面一体”上海中考英语作文训练（上）范文150篇-学生版(1)(1).pdf"
+    pwd = "573827"
     
     remove_pdf_password(file_path, pwd)
