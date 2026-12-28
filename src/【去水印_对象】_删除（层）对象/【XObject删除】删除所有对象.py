@@ -130,7 +130,7 @@ if __name__ == "__main__":
 
     input_path = "/Volumes/西数4T外置/Chrome下载目录/天哥事业编600题.pdf"
     target_name = ["ALL"]  # 支持 str / int / list；"ALL" 表示全部
-    try_run = False
+    try_run = True
 
     output_suffix = "标记" if try_run else "去水印"
     # 生成输出文件名时把列表拼起来，避免出现非法字符

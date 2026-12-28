@@ -2,3 +2,4 @@ Pillow
 pymupdf
 Spire.PDF
 natsort
+pikepdf
